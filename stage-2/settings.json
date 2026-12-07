@@ -1,0 +1,135 @@
+[
+  {
+    "id": 785,
+    "x": 36,
+    "y": 76,
+    "size": 64,
+    "objects": [
+      "person",
+      "skis"
+    ],
+    "observation": "A stop sign floats over the snow to the left of the skier.",
+    "source": "https://farm8.staticflickr.com/7015/6795644157_f019453ae7_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000000785.jpg"
+  },
+  {
+    "id": 885,
+    "x": 50,
+    "y": 239,
+    "size": 52,
+    "objects": [
+      "person",
+      "tennis racket"
+    ],
+    "observation": "A stop sign floats over the left side of the tennis court.",
+    "source": "https://farm4.staticflickr.com/3715/9639200419_ee41490b2a_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000000885.jpg"
+  },
+  {
+    "id": 1993,
+    "x": 441,
+    "y": 25,
+    "size": 70,
+    "objects": [
+      "bed",
+      "chair"
+    ],
+    "observation": "A stop sign floats against the wall above the bed.",
+    "source": "https://farm4.staticflickr.com/3413/3223600591_25cb6f12c6_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000001993.jpg"
+  },
+  {
+    "id": 7281,
+    "x": 80,
+    "y": 44,
+    "size": 55,
+    "objects": [
+      "person",
+      "horse"
+    ],
+    "observation": "A stop sign appears in the sky beside the riders.",
+    "source": "https://farm5.staticflickr.com/4112/5022207571_74aab92fd5_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000007281.jpg"
+  },
+  {
+    "id": 7574,
+    "x": 475,
+    "y": 31,
+    "size": 85,
+    "objects": [
+      "refrigerator",
+      "microwave",
+      "bottle"
+    ],
+    "observation": "A stop sign appears over a kitchen cabinet.",
+    "source": "https://farm8.staticflickr.com/7054/6924897347_7266fd119c_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000007574.jpg"
+  },
+  {
+    "id": 7991,
+    "x": 27,
+    "y": 145,
+    "size": 60,
+    "objects": [
+      "carrot",
+      "knife"
+    ],
+    "observation": "A stop sign floats to the left of the plate of food.",
+    "source": "https://farm6.staticflickr.com/5283/5355551637_6638017f91_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000007991.jpg"
+  },
+  {
+    "id": 11149,
+    "x": 172,
+    "y": 273,
+    "size": 67,
+    "objects": [
+      "bicycle",
+      "motorcycle"
+    ],
+    "observation": "A stop sign appears on the pavement in front of the bikes.",
+    "source": "https://farm4.staticflickr.com/3625/3323418866_ea5017538d_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000011149.jpg"
+  },
+  {
+    "id": 13348,
+    "x": 458,
+    "y": 25,
+    "size": 69,
+    "objects": [
+      "airplane",
+      "person",
+      "truck"
+    ],
+    "observation": "A stop sign floats in the sky above the airplane.",
+    "source": "https://farm9.staticflickr.com/8286/7733450942_0da3e941b4_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000013348.jpg"
+  },
+  {
+    "id": 14439,
+    "x": 482,
+    "y": 249,
+    "size": 83,
+    "objects": [
+      "person",
+      "kite",
+      "chair"
+    ],
+    "observation": "A stop sign appears on the grass below the kite flyers.",
+    "source": "https://farm4.staticflickr.com/3544/3506151605_2a3530b2f9_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000014439.jpg"
+  },
+  {
+    "id": 17182,
+    "x": 258,
+    "y": 65,
+    "size": 75,
+    "objects": [
+      "book",
+      "chair"
+    ],
+    "observation": "A stop sign appears on the classroom blackboard.",
+    "source": "https://farm4.staticflickr.com/3020/2906486794_80400b009e_z.jpg",
+    "download": "https://images.cocodataset.org/val2017/000000017182.jpg"
+  }
+]
