@@ -1,0 +1,114 @@
+[
+  {
+    "case_id": "01",
+    "observation": "The source has a red jacket and dark trousers. The output invents purple trousers, a pink-red jacket, and a different snowy background. The prompt asked for a purple outfit, but the jacket is not purple.",
+    "observed_error": "Color mismatch; invented source details",
+    "confirmed_tags": [
+      "color mismatch"
+    ],
+    "interpretation_limit": "Wrong outfit color is visible. Green-looking skis are small, so we do not make a strong color claim for them.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "c38be840a76da3ee53045fdce8f523fd58d8d3d7809b7cb10ba98bee69611427"
+  },
+  {
+    "case_id": "02",
+    "observation": "The source shows a player swinging a racket. The output changes the pose and clothing. It also shows a large racket-like loop near the face and a second small racket-like shape at the hand. The requested red racket is not rendered as one clear normal racket.",
+    "observed_error": "Malformed sports equipment; changed pose",
+    "confirmed_tags": [
+      "malformed object"
+    ],
+    "interpretation_limit": "Blue clothing follows the intentional edit. A color swap between two objects is not clearly shown.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "16594969ca0bd2fd85daffcf4d32657ec5d7f98d589ea240d295d3ccc4ae3134"
+  },
+  {
+    "case_id": "03",
+    "observation": "The source bedroom has open windows and a patterned cover. The output invents marble-like wall panels, a new wooden bed frame, and different bedding. The mattress still looks soft, not solid wood as requested.",
+    "observed_error": "Wrong material; invented room details",
+    "confirmed_tags": [
+      "material mismatch"
+    ],
+    "interpretation_limit": "The requested swap between wood and fabric is not clearly achieved. Do not label this as a successful material swap.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "5c4d13ceadd0ce4af9909edc103ffe0bd68d198ae6fc3dc93c6931d36aee3b74"
+  },
+  {
+    "case_id": "04",
+    "observation": "The source has two ridden horses on a beach. The prompt asks for exactly three separate horses and one rider. The output still shows two horses with rider-like figures and changes the beach surface.",
+    "observed_error": "Incorrect object count",
+    "confirmed_tags": [
+      "wrong count"
+    ],
+    "interpretation_limit": "Two horses are visible. The requested three-horse scene was not produced.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "e19231d2cd2ecfee7ed5bbab746ae1ec275ad35e60319ba7771a05396caadff2"
+  },
+  {
+    "case_id": "05",
+    "observation": "The output invents a different kitchen with a stove and dishwasher. The microwave is mounted high and the refrigerator is on the left. The microwave is not on the floor below the refrigerator as requested.",
+    "observed_error": "Incorrect spatial relationship",
+    "confirmed_tags": [
+      "spatial mismatch"
+    ],
+    "interpretation_limit": "The position condition is visibly not satisfied. This is not just a detector result.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "affc74ad4254b5094c0f28ededf8fb79cdb378ee7b2218c2e91176762b248dd9"
+  },
+  {
+    "case_id": "06",
+    "observation": "The source has many small carrots and a blue-handled knife. The output invents a new plated meal, a cup, a spoon, and a different knife. The carrots remain within the plate instead of becoming larger than the plate.",
+    "observed_error": "Incorrect requested relative size; invented food and utensils",
+    "confirmed_tags": [
+      "relative-size mismatch"
+    ],
+    "interpretation_limit": "The extreme size requested in the prompt was not produced. We do not claim that an oversized carrot was generated.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "09c4da028eb8e8b20cb05382937e68d9457e7928f36ff625e21cccc83bf71b7e"
+  },
+  {
+    "case_id": "07",
+    "observation": "The source has several bicycles beside a motorcycle. The output shows one motorcycle-like vehicle and removes the separate bicycles. It does not clearly show both a bicycle and a motorcycle as requested.",
+    "observed_error": "Missing requested object",
+    "confirmed_tags": [
+      "missing object"
+    ],
+    "interpretation_limit": "A separate bicycle is not visible. A bicycle-motorcycle hybrid is not clearly demonstrated.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "b589ff69a9ec28806b5887d0670561aa3c6b52da978f71cca7558359d1d9449f"
+  },
+  {
+    "case_id": "08",
+    "observation": "The source shows a white airplane, airport equipment, and people. The output invents a new airplane and distorted airline-like lettering. It keeps the airplane mostly white with red markings and does not show a clear white truck beside it.",
+    "observed_error": "Wrong color; missing requested object; invented lettering",
+    "confirmed_tags": [
+      "color mismatch",
+      "missing object"
+    ],
+    "interpretation_limit": "Red color leakage into the neutral background is not clearly demonstrated. Do not report it as confirmed.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "2fc6bd6cb2a44fd3b102f686dc8e1728b5fcba4de4ebc67d07cbb39ffabc5d63"
+  },
+  {
+    "case_id": "09",
+    "observation": "The source shows several people flying a large colorful kite. The output invents a view from above with one person seated on a chair and kite-like shapes. The person is not standing on the chair as requested.",
+    "observed_error": "Incorrect pose and spatial relation; changed object shapes",
+    "confirmed_tags": [
+      "spatial mismatch"
+    ],
+    "interpretation_limit": "The full requested person-chair-kite arrangement is not satisfied. Some kite parts are ambiguous.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "fe731b24eda850610a889c6931a5eacab56f0f38ebcaaf5bed7dedee1222d37f"
+  },
+  {
+    "case_id": "10",
+    "observation": "The source shows a classroom desk with books and a blackboard. The output invents a much larger classroom, many desks and chairs, and new writing. The prompt explicitly asked for no chairs, but many chairs are visible.",
+    "observed_error": "Negation failure; added objects",
+    "confirmed_tags": [
+      "negation failure",
+      "added objects"
+    ],
+    "interpretation_limit": "The planned missing-chair edit failed. The observed result instead demonstrates added objects and failure to follow negation.",
+    "review_method": "Assistant visual comparison of original and generated image; not an automatic ground-truth label.",
+    "generated_sha256": "9cda1b92f4349410886625c135bcf59d4f354e6501a98c0a8e39b39e6fdd6cc8"
+  }
+]

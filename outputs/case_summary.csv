@@ -1,0 +1,11 @@
+case_id,target_error,original_detections,generated_detections,expected_source_objects
+01,wrong_color,5,2,"person, skis"
+02,attribute_binding,14,4,"person, tennis racket"
+03,swapped_materials,7,4,"bed, chair"
+04,wrong_count,14,4,"person, horse"
+05,spatial_relation,22,6,"refrigerator, microwave, bottle"
+06,relative_size,27,7,"carrot, knife"
+07,mixed_features,9,1,"bicycle, motorcycle"
+08,color_leakage,14,3,"airplane, person, truck"
+09,spatial_relation,25,5,"person, kite, chair"
+10,missing_objects,11,17,"book, chair"

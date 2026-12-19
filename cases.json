@@ -1,0 +1,155 @@
+[
+  {
+    "case_id": "01",
+    "coco_id": 785,
+    "source_objects": [
+      "person",
+      "skis"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000000785.jpg",
+    "source_url": "https://farm8.staticflickr.com/7015/6795644157_f019453ae7_z.jpg",
+    "seed": 202601,
+    "target_error": "wrong_color",
+    "prompt": "A photo of a skier on snow. The skier wears a bright purple outfit and uses bright green skis. Keep the mountain scene.",
+    "related_papers": "StructureDiffusion; GenEval",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "02",
+    "coco_id": 885,
+    "source_objects": [
+      "person",
+      "tennis racket"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000000885.jpg",
+    "source_url": "https://farm4.staticflickr.com/3715/9639200419_ee41490b2a_z.jpg",
+    "seed": 202602,
+    "target_error": "attribute_binding",
+    "prompt": "A photo of a tennis player in bright blue clothing holding a bright red tennis racket on a court. Both objects are clearly visible.",
+    "related_papers": "StructureDiffusion; GenEval",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "03",
+    "coco_id": 1993,
+    "source_objects": [
+      "bed",
+      "chair"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000001993.jpg",
+    "source_url": "https://farm4.staticflickr.com/3413/3223600591_25cb6f12c6_z.jpg",
+    "seed": 202603,
+    "target_error": "swapped_materials",
+    "prompt": "A photo of a bedroom with a solid wooden mattress on the bed and a soft fabric chair next to the bed. Keep both objects visible.",
+    "related_papers": "StructureDiffusion",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "04",
+    "coco_id": 7281,
+    "source_objects": [
+      "person",
+      "horse"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000007281.jpg",
+    "source_url": "https://farm5.staticflickr.com/4112/5022207571_74aab92fd5_z.jpg",
+    "seed": 202604,
+    "target_error": "wrong_count",
+    "prompt": "A photo of exactly three horses standing beside one rider in an open field. All three horses must be separate and clearly visible.",
+    "related_papers": "StructureDiffusion; GenEval",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "05",
+    "coco_id": 7574,
+    "source_objects": [
+      "refrigerator",
+      "microwave",
+      "bottle"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000007574.jpg",
+    "source_url": "https://farm8.staticflickr.com/7054/6924897347_7266fd119c_z.jpg",
+    "seed": 202605,
+    "target_error": "spatial_relation",
+    "prompt": "A photo of a kitchen. A microwave is on the floor below a refrigerator. Both the microwave and the refrigerator are fully visible.",
+    "related_papers": "GenEval; Getting it Right",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "06",
+    "coco_id": 7991,
+    "source_objects": [
+      "carrot",
+      "knife"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000007991.jpg",
+    "source_url": "https://farm6.staticflickr.com/5283/5355551637_6638017f91_z.jpg",
+    "seed": 202606,
+    "target_error": "relative_size",
+    "prompt": "A photo of food on a plate with an enormous carrot, larger than the plate, and a tiny knife beside the plate.",
+    "related_papers": "Getting it Right",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "07",
+    "coco_id": 11149,
+    "source_objects": [
+      "bicycle",
+      "motorcycle"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000011149.jpg",
+    "source_url": "https://farm4.staticflickr.com/3625/3323418866_ea5017538d_z.jpg",
+    "seed": 202607,
+    "target_error": "mixed_features",
+    "prompt": "A photo of a bicycle beside a motorcycle. The bicycle has motorcycle wheels and an engine. Keep both vehicles visible.",
+    "related_papers": "StructureDiffusion",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "08",
+    "coco_id": 13348,
+    "source_objects": [
+      "airplane",
+      "person",
+      "truck"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000013348.jpg",
+    "source_url": "https://farm9.staticflickr.com/8286/7733450942_0da3e941b4_z.jpg",
+    "seed": 202608,
+    "target_error": "color_leakage",
+    "prompt": "A photo of a bright red airplane beside a white airport truck. The runway and sky are neutral colors. Both objects are visible.",
+    "related_papers": "StructureDiffusion; GenEval",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "09",
+    "coco_id": 14439,
+    "source_objects": [
+      "person",
+      "kite",
+      "chair"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000014439.jpg",
+    "source_url": "https://farm4.staticflickr.com/3544/3506151605_2a3530b2f9_z.jpg",
+    "seed": 202609,
+    "target_error": "spatial_relation",
+    "prompt": "A photo of a kite lying on the grass below a person who stands on a chair. The kite, person, and chair are all visible.",
+    "related_papers": "GenEval; Getting it Right",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  },
+  {
+    "case_id": "10",
+    "coco_id": 17182,
+    "source_objects": [
+      "book",
+      "chair"
+    ],
+    "download_url": "https://images.cocodataset.org/val2017/000000017182.jpg",
+    "source_url": "https://farm4.staticflickr.com/3020/2906486794_80400b009e_z.jpg",
+    "seed": 202610,
+    "target_error": "missing_objects",
+    "prompt": "A photo of a classroom with books and a blackboard, with no chairs anywhere. Keep the room recognizable.",
+    "related_papers": "StructureDiffusion; GenEval; Getting it Right",
+    "method_note": "The prompt intentionally changes the source. Inspect the output before claiming that the target error happened."
+  }
+]

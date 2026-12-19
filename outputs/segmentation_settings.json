@@ -1,0 +1,10 @@
+{
+  "model": "torchvision/maskrcnn_resnet50_fpn",
+  "weights": "COCO_V1",
+  "weights_url": "https://download.pytorch.org/models/maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth",
+  "confidence_threshold": 0.5,
+  "mask_probability_threshold": 0.5,
+  "device": "cpu",
+  "area_formula": "100 * foreground mask pixels / full image pixels",
+  "warning": "Model estimates may be wrong. No detection does not prove absence. Masks can overlap."
+}
